@@ -79,8 +79,8 @@ Interactive Figma prototype: [Kaboom! (Kaboom) Mockups](https://www.figma.com/de
 | Login | <img width="150" alt="Login" src="./asset/Login.png" /> | Must Have 2 (account access) |
 | Connect | <img width="150" alt="Connect" src="./asset/Connect.png" /> | Must Have 2 (pair the robot with the app) |
 | Homepage | <img width="150" alt="Homepage" src="./asset/Homepage.png" /> | Must Have 3 (select a target duration and start a session) |
-| Focused Status in Session | <img width="150" alt="Focused Status in Session" src="./asset/Focused Status in Session.png" /> | Must Have 4, 5, 6 (focus state, expression, live status) |
-| Distracted Status in Session | <img width="150" alt="Distracted Status In Session" src="./asset/Distracted Status In Session.png" /> | Must Have 4, 5, 6 |
+| Focused Status in Session | <img width="150" alt="Focused Status in Session" src="https://github.com/user-attachments/assets/e264f748-ef59-4142-b5b3-35c31276ef8e" /> | Must Have 4, 5, 6 (focus state, expression, live status) |
+| Distracted Status in Session | <img width="150"  alt="Distracted Status In Session" src="https://github.com/user-attachments/assets/0956e7fb-4e2e-49f2-a643-91c5e1564c62" /> | Must Have 4, 5, 6 |
 | Session Complete | <img width="150" alt="Session Complete" src="./asset/Session Complete.png" /> | Must Have 7, 8, 10 (coins earned, outcome, summary) |
 | Shop | <img width="150" alt="Shop" src="./asset/Shop.png" /> | Must Have 9 (spend coins on hats, screens and effects) |
 | Admin | <img width="150" alt="Shop" src="./asset/Admin Dashboard.png" /> | Must Have 13 (Admin dashboard) |
